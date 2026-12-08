@@ -10,7 +10,7 @@ I build complete web products: backend, frontend, database, deployment and autom
 |---|---|---|---|
 | <img src="https://raw.githubusercontent.com/zekotha444/leadflow-showcase/main/screenshots/pipeline.jpg" width="220"> | **[LeadFlow](https://github.com/zekotha444/leadflow-showcase)** | Lead management and CRM with automatic scoring, routing and follow-ups | .NET 10, React 19, TypeScript, PostgreSQL, Docker |
 | <img src="https://raw.githubusercontent.com/zekotha444/fleet-cockpit-showcase/main/screenshots/overview.jpg" width="220"> | **[Fleet Cockpit](https://github.com/zekotha444/fleet-cockpit-showcase)** | Fleet management SaaS with an AI assistant | Python, FastAPI, SQLite, Claude API |
-| <img src="https://raw.githubusercontent.com/zekotha444/qoltv-showcase/main/screenshots/home.jpg" width="220"> | **[QolTV](https://github.com/zekotha444/qoltv-showcase)** | Match recordings and clip sharing for amateur football pitches | Python, Flask, SQLite |
+
 | <img src="https://raw.githubusercontent.com/zekotha444/mavera-insurance-showcase/main/screenshots/home.jpg" width="220"> | **[Insurance Agency Website](https://github.com/zekotha444/mavera-insurance-showcase)** | Quote-request site with an agency portal and a custom animation engine | Python, Netlify Functions, vanilla JS |
 
 ## Tech
